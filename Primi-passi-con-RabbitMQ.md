@@ -2,7 +2,7 @@ Il server Rabbit è deployato su un app Heroku - test-client-rabbitmq - sotto lo
 EMAIL: pierpaolo.pdd@gmail.com<br>
 PASSWORD: Pierpaolo1989NA?<br>
 <br>
-L'add-on Heroku utilizzato è <string>CloudAMQP</strong>, nel suo piano <i>Little Lemur</i><(free). Per consultare tutti i piani e le tariffe, visita il link seguente:<br>
+L'add-on Heroku utilizzato è <string>CloudAMQP</strong>, nel suo piano <i>Little Lemur</i>(free). Per consultare tutti i piani e le tariffe, visita il link seguente:<br>
 https://elements.heroku.com/addons/cloudamqp<br>
 <br>
 Il progetto pubblica un messaggio sulla coda denominata "hello", definita durevole(quindi i messaggi non si perderanno in caso di crash del server).<br>
