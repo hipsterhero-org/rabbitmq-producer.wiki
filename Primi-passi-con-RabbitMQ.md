@@ -9,8 +9,9 @@ Se la connessione è ok, comparirà il seguente messaggio:<br>
 Message sent to the RabbitMQ Successfully
 <br>
 E' possibile modificare alcuni dei parametri della configurazione Rabbit all'interno del file application.properties come ad esempio nome coda, routing ed exchange:<br>
-heroku.rabbitmq.exchange=javainuse.exchange
-heroku.rabbitmq.queue=hello
+<br>
+heroku.rabbitmq.exchange=javainuse.exchange<br>
+heroku.rabbitmq.queue=hello<br>
 heroku.rabbitmq.routingkey=javainuse.routingkey
 
 
