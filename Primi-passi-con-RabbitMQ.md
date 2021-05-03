@@ -1,4 +1,4 @@
-Il server Rabbit è deployato su un app Heroku - test-client-rabbitmq - sotto lo spazio Heroku accessibile con le seguenti credenziali:<br>
+Il server Rabbit è deployato su un app Heroku - test-client-rabbitmq - sotto lo spazio accessibile con le seguenti credenziali:<br>
 EMAIL: pierpaolo.pdd@gmail.com<br>
 PASSWORD: Pierpaolo1989NA?<br>
 <br>
