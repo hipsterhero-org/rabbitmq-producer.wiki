@@ -10,7 +10,7 @@ Per poter testare l'invio del messaggio, una volta runnato il progetto come spri
 http://localhost:8080/producer?name=ciao&id=1<br>
 Se la connessione è ok, comparirà il seguente messaggio <i>Message sent to the RabbitMQ Successfully</i>
 <br>
-E' possibile modificare alcuni dei parametri della configurazione Rabbit all'interno del file application.properties come ad esempio nome coda, routing ed exchange:<br>
+E' possibile modificare alcuni dei parametri della configurazione Rabbit all'interno del file application.properties come ad esempio nome coda, routing ed exchange:
 <br>
 <ul>
 <li>
