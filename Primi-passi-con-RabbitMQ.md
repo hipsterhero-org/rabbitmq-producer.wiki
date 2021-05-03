@@ -23,11 +23,10 @@ heroku.rabbitmq.queue=hello
 heroku.rabbitmq.routingkey=test.routingkey
 </li>
 </ul>
-<br>
 <h4>CREDENZIALI DI ACCESSO CONSOLE RABBIT</h4>
-Per accedere alla console admin di RabbitMQ, accedere al link https://whale.rmq.cloudamqp.com/#/ con le seguenti credenziali:<br>
-USERNAME:lqaekayw<br>
-PASSWORD:EhmHDkP3Y3tiEBHGXFcqWsdrHQU4DcUp
+Per accedere alla console admin di RabbitMQ, accedere al link <a href="https://whale.rmq.cloudamqp.com/#/">https://whale.rmq.cloudamqp.com/#/</a> con le seguenti credenziali:<br>
+USERNAME: lqaekayw<br>
+PASSWORD: EhmHDkP3Y3tiEBHGXFcqWsdrHQU4DcUp
 
 
 
