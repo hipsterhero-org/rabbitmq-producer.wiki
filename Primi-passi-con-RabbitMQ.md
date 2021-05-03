@@ -27,6 +27,7 @@ heroku.rabbitmq.routingkey=test.routingkey
 Per accedere alla console admin di RabbitMQ, accedere al link <a href="https://whale.rmq.cloudamqp.com/#/">https://whale.rmq.cloudamqp.com/#/</a> con le seguenti credenziali:<br>
 USERNAME: lqaekayw<br>
 PASSWORD: EhmHDkP3Y3tiEBHGXFcqWsdrHQU4DcUp<br>
+<br>
 Un esempio di app Java(senza Spring) che fa sia da producer che da consumer è disponibile in questa stessa org al link:<br>
 https://github.com/hipsterhero-org/client-rabbitmq
 
